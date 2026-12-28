@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Lívia Ghirardi</title>
 <meta name="claude:search" content="Portfólio pessoal de Lívia Ghirardi, estudante de Análise e Desenvolvimento de Sistemas. Página única em roxo e rosa com uma estante ilustrada à noite, em que cada livro abre um projeto e um gatinho reage ao carinho. Mostra projetos, habilidades, experiência, formação e contato.">
-<meta name="description" content="Lívia Ghirardi, estudante de Análise e Desenvolvimento de Sistemas no SENAI Sorocaba. Projetos em React, TypeScript, Python e PostgreSQL.">
+<meta name="description" content="Lívia Ghirardi, estudante de Análise e Desenvolvimento de Sistemas no SENAI Sorocaba. Projetos em Java, Spring Boot, Angular, React e Python.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Young+Serif&display=swap">
 <style>
 :root{color-scheme:light;--noite:#2c1633;--noite2:#40224a;--roxo:#9c3c9c;--roxo2:#7a2b7d;--lilas:#ead9f1;--rosa:#ffb8d0;--rosa2:#fcdfe8;--tinta:#2c1633;--suave:#64506b;--linha:#dcc9e2}
@@ -53,7 +53,8 @@ nav div a{flex:none;text-decoration:none;font-weight:500;font-size:16px;padding-
 .lune{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,4vw,60px);align-items:center;margin-top:44px}
 .telas{position:relative;padding:0 0 40px 0}
 .telas img{border-radius:14px;box-shadow:0 18px 40px #2c163338}
-.telas img+img{position:absolute;right:-8px;bottom:0;width:23%;border-radius:18px;border:5px solid var(--noite)}
+.uma{padding:0}.foto.telas{position:relative;padding-bottom:clamp(40px,5vw,64px)}
+.telas img+img{position:absolute;right:10px;bottom:14px;width:23%;border-radius:18px;border:5px solid var(--noite)}
 small{display:block;font-size:14px;line-height:1.5;color:var(--suave);margin-top:14px}
 .proj p{margin-top:14px}.stack{color:var(--suave);font-size:16px}
 .dec{background:#fff;border-radius:14px;padding:18px 20px;margin-top:20px}.dec p{margin:4px 0 0}
@@ -62,8 +63,12 @@ small{display:block;font-size:14px;line-height:1.5;color:var(--suave);margin-top
 .outros .proj{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,5vw,72px);align-items:center}
 .outros .proj+.proj{margin-top:clamp(56px,7vw,96px)}
 .outros .proj:nth-child(even) .foto{order:2}
-.foto{border-radius:18px;padding:clamp(14px,2.4vw,30px)}.foto img{border-radius:8px;width:100%}
+.foto{border-radius:18px;padding:clamp(14px,2.4vw,30px)}.foto img{border-radius:8px;width:100%}.foto.telas small{padding-right:26%}.foto.telas img+img{width:21%;border-radius:14px;border-width:4px}
 .outros .dec{background:var(--lilas)}
+
+.fluxo{list-style:none;margin:44px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.fluxo img{border-radius:12px;margin-bottom:16px}.fluxo b{display:block;font:21px/1.25 "Young Serif",Georgia,serif;font-weight:400}.fluxo span{display:block;margin-top:6px}
+.pesq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,48px);margin-top:clamp(56px,7vw,96px);background:var(--noite);color:#fff;border-radius:20px;padding:clamp(24px,4vw,44px)}.pesq p{margin-top:12px;color:#ecdcf0}
 
 /* sobre */
 .rosa{background:var(--rosa2)}
@@ -75,8 +80,8 @@ small{display:block;font-size:14px;line-height:1.5;color:var(--suave);margin-top
 .estuda{margin-top:28px;background:var(--lilas);border-radius:14px;padding:20px 24px;max-width:none}
 
 /* experiência */
-.exp{margin-top:40px}.exp li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:8px 40px;padding:28px 0;border-top:1px solid #6b4775}
-.exp .q{color:var(--rosa);font-weight:600}.exp .o{color:#dcc6e2;margin-top:4px}.exp p+p{margin-top:12px}.exp h3+p{margin-top:10px;color:#ecdcf0}
+.exp{margin-top:40px}.exp>li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:8px 40px;padding:28px 0;border-top:1px solid #6b4775}
+.exp .q{color:var(--rosa);font-weight:600}.exp .o{color:#dcc6e2;margin-top:4px}.exp p+p{margin-top:12px}.pts{list-style:disc;padding-left:20px;margin-top:12px;color:#ecdcf0;max-width:66ch}.pts li{margin-top:6px}.pts li::marker{color:var(--rosa)}.exp .ti{margin-top:16px}.ti b{color:var(--rosa)}
 .curso{padding-block:16px;border-top:1px solid var(--linha)}.curso span{display:block;color:var(--suave);font-size:16px}.curso b{font-weight:600}
 .cursos{columns:2;column-gap:40px}.cursos .curso{break-inside:avoid}
 .form h3{margin-bottom:18px}
@@ -88,7 +93,7 @@ small{display:block;font-size:14px;line-height:1.5;color:var(--suave);margin-top
 .mail{overflow-wrap:anywhere}
 footer{background:var(--noite);color:#dcc6e2;padding:22px max(5vw,16px);font-size:15px}
 @media(max-width:860px){.lune,.dois,.outros .proj{grid-template-columns:minmax(0,1fr)}.outros .proj:nth-child(even) .foto{order:0}.lune .telas{order:-1}}
-@media(max-width:700px){.hero{grid-template-columns:minmax(0,1fr);gap:0}.hero>div{padding-block:18px 26px}.hero p{font-size:18px}.exp li,.prova li{grid-template-columns:minmax(0,1fr)}.cursos{columns:1}.nums{gap:14px;font-size:15px;line-height:1.4}}
+@media(max-width:700px){.exp h3{margin-top:10px}.fluxo,.pesq{grid-template-columns:minmax(0,1fr)}.hero{grid-template-columns:minmax(0,1fr);gap:0}.hero>div{padding-block:18px 26px}.hero p{font-size:18px}.exp>li,.prova li{grid-template-columns:minmax(0,1fr)}.cursos{columns:1}.nums{gap:14px;font-size:15px;line-height:1.4}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -99,11 +104,11 @@ footer{background:var(--noite);color:#dcc6e2;padding:22px max(5vw,16px);font-siz
 <div class="hero">
 <div>
 <h1>Oi, eu sou a Lívia. Faço software para problemas que eu conheço de perto.</h1>
-<p>Estudo Análise e Desenvolvimento de Sistemas no SENAI, em Sorocaba. Busco estágio ou vaga júnior em desenvolvimento, com interesse em dados e IA.</p>
+<p>Estudo Análise e Desenvolvimento de Sistemas no SENAI, em Sorocaba. Busco estágio em TI, com foco em desenvolvimento e interesse em dados e IA.</p>
 <div class="acts"><a class="btn" href="#projetos">Ver projetos</a><a class="lk" href="#contato">Falar comigo</a></div>
 </div>
 
-<svg viewBox="0 0 680 600" role="group" aria-label="Estante à noite: quatro livros com os nomes dos projetos e um gatinho deitado sobre uma pilha de livros">
+<svg viewBox="0 0 680 600" role="group" aria-label="Estante à noite: cinco livros com os nomes dos projetos e um gatinho deitado sobre uma pilha de livros">
 <defs><linearGradient id="ceu" x2="0" y2="1"><stop stop-color="#42307c"/><stop offset="1" stop-color="#a45aa8"/></linearGradient>
 <clipPath id="jan"><path d="M170 440V190a190 170 0 0 1 380 0V440Z"/></clipPath></defs>
 <g aria-hidden="true">
@@ -113,7 +118,7 @@ footer{background:var(--noite);color:#dcc6e2;padding:22px max(5vw,16px);font-siz
 <g fill="#fff0c9"><circle cx="240" cy="120" r="3"/><circle cx="300" cy="70" r="2.5"/><circle cx="330" cy="170" r="3"/><circle cx="215" cy="215" r="2.5"/><circle cx="512" cy="220" r="3"/><circle cx="395" cy="225" r="2"/><circle cx="275" cy="245" r="2"/></g>
 <path d="M160 360q90-70 190-30t210-40v160H160Z" fill="#7b4390"/>
 <path d="M160 450v-62h44v-26l26-20 26 20v34h40v-48h52v30h38l24-24 24 24v22h50v-44h76v94Z" fill="#4a2860"/>
-<g fill="#ffd98f"><path d="M330 368h12v14h-12zM424 382h14v16h-14zM500 372h14v16h-14z"/></g></g>
+<g fill="#ffd98f"><path d="M424 382h14v16h-14zM500 372h14v16h-14z"/></g></g>
 <path d="M360 20v430M170 235h380" stroke="#6a3f74" stroke-width="12"/><path d="M134 440h452v20H134z" fill="#85528c"/>
 <!-- pilha de livros -->
 <path d="M352 556h296v44H352z" fill="#5d2f7a"/><path d="M640 562h8v32h-8zM352 562h12v32h-12z" fill="#fbeef2"/>
@@ -145,20 +150,34 @@ footer{background:var(--noite);color:#dcc6e2;padding:22px max(5vw,16px);font-siz
 <main>
 <section class="band lilas" id="projetos"><div class="in">
 <h2>Projetos</h2>
-<div class="lune proj" id="lune">
+<div class="lune proj" id="progest">
 <div>
-<h3>LUNÉ, um organizador para a vida inteira</h3>
-<p>Trabalho de dia e faço faculdade à noite, e nenhum aplicativo juntava agenda, estudos, finanças e leituras do jeito que eu precisava. Então fiz o meu, que roda no navegador e instala no celular.</p>
-<div class="dec"><b>Uma decisão do projeto</b><p>O app funciona sem internet, mas financeiro, consultas médicas e diário nunca ficam guardados no aparelho. Ali, privacidade vale mais que conveniência.</p></div>
-<p class="stack">React, TypeScript, Tailwind, Supabase (PostgreSQL), PWA</p>
-<div class="acts"><a class="btn" href="https://lune-jade-sigma.vercel.app">Abrir o LUNÉ</a><a class="lk" href="https://github.com/liviaghirardi/personal_life_organizer">Ver código</a></div>
+<h3>ProGest, do orçamento no site até a entrega da fábrica</h3>
+<p>Sistema completo para a Amaral Alambrados, fábrica de telas em Sorocaba: um site para o cliente, um painel de gestão para a equipe e uma API que liga os dois.</p>
+<div class="dec"><b>Minha parte</b><p>Projeto acadêmico em dupla. Fiz o login de clientes e da equipe, os perfis de acesso, a recuperação de senha e as telas do painel, e publiquei o sistema na nuvem.</p></div>
+<div class="dec"><b>Uma decisão do projeto</b><p>Cada pessoa vê só o que precisa. Quem trabalha na produção acessa pedidos e entregas, mas não o financeiro.</p></div>
+<p class="stack">Java, Spring Boot, Angular, PostgreSQL, Docker, AWS EC2</p>
+<div class="acts"><a class="btn" href="https://progest-beryl.vercel.app">Abrir o site</a><a class="lk" href="https://pro-gest-rho.vercel.app">Ver o painel</a><a class="lk" href="https://github.com/liviaghirardi/ProGest">Ver código</a></div>
 </div>
-<div class="telas"><img src="img/lune.webp" width="1440" height="870" alt="Visão geral do LUNÉ, com prioridades, agenda do dia, hábitos e metas"><img src="img/lune-celular.webp" width="520" height="1125" alt="LUNÉ no celular"><small>Telas do protótipo, com dados de exemplo.</small></div>
+<div class="telas uma"><img src="img/progest-producao.webp" width="1440" height="900" alt="Painel ProGest com o quadro de produção: a fazer, em produção e entregue"><small>Clientes, pedidos e valores das telas são fictícios.</small></div>
 </div>
-<div class="nums"><div><b>9</b>módulos, da agenda ao diário</div><div><b>81</b>arquivos de testes automatizados</div><div><b>5</b>checagens automáticas a cada pull request</div></div>
+<ol class="fluxo">
+<li><img src="img/progest-site.webp" width="1000" height="625" loading="lazy" alt="Site da Amaral Alambrados com o configurador"><b>O cliente monta o pedido</b><span>Escolhe arame, malha e medidas e vê o preço na hora, com frete pelo CEP.</span></li>
+<li><img src="img/progest-aprovacao.webp" width="1000" height="625" loading="lazy" alt="Fila de aprovação de pedidos no painel"><b>A fábrica aprova e produz</b><span>O pedido entra na fila do painel e segue para o quadro de produção.</span></li>
+<li><img src="img/progest-financeiro.webp" width="1000" height="625" loading="lazy" alt="Financeiro do painel, com entradas, saídas e saldo"><b>O financeiro acompanha</b><span>Contas a receber, compras, saídas e comparativo de cada mês.</span></li>
+</ol>
+<div class="nums"><div><b>3</b>aplicações: site, painel e API</div><div><b>131</b>testes automatizados</div><div><b>2</b>ambientes no ar: Vercel com Render, e AWS</div></div>
 </div></section>
 
 <section class="band outros"><div class="in">
+<article class="proj" id="lune">
+<div class="foto telas" style="background:#ead9f1"><img src="img/lune.webp" width="1440" height="870" loading="lazy" alt="Visão geral do LUNÉ, com prioridades, agenda do dia, hábitos e metas"><img src="img/lune-celular.webp" width="520" height="1125" loading="lazy" alt="LUNÉ no celular"><small>Telas do protótipo, com dados de exemplo.</small></div>
+<div><h3>LUNÉ</h3>
+<p>Trabalho de dia e faço faculdade à noite, e nenhum aplicativo juntava agenda, estudos, finanças e leituras do jeito que eu precisava. Então fiz o meu: 9 módulos, no navegador ou instalado no celular.</p>
+<div class="dec"><b>Uma decisão do projeto</b><p>O app funciona sem internet, mas financeiro, consultas médicas e diário nunca ficam guardados no aparelho. Ali, privacidade vale mais que conveniência.</p></div>
+<p class="stack">React, TypeScript, Tailwind, Supabase (PostgreSQL), PWA</p>
+<div class="acts"><a class="btn" href="https://lune-jade-sigma.vercel.app">Abrir o LUNÉ</a><a class="lk" href="https://github.com/liviaghirardi/personal_life_organizer">Ver código</a></div></div>
+</article>
 <article class="proj" id="agente">
 <div class="foto" style="background:#ffb8d0"><img src="img/agente.webp" width="1200" height="948" loading="lazy" alt="Tela inicial do Agente de Candidatura, com campos para currículo e vaga"></div>
 <div><h3>Agente de Candidatura IA</h3>
@@ -183,6 +202,10 @@ footer{background:var(--noite);color:#dcc6e2;padding:22px max(5vw,16px);font-siz
 <p class="stack">HTML, CSS</p>
 <div class="acts"><a class="btn" href="https://blibiotech.vercel.app">Abrir a Bibliotech</a><a class="lk" href="https://github.com/liviaghirardi/Blibiotech">Ver código</a></div></div>
 </article>
+<div class="pesq">
+<div><h3>Iniciação científica em IA</h3><p>Em andamento no SENAI: um sistema que registra a frequência dos alunos por reconhecimento facial, com visão computacional e machine learning. Inclui a modelagem do banco de usuários.</p></div>
+<div><h3>Extensão com a AAI</h3><p>Com a Associação do Amor Inclusivo, criei conteúdo de conscientização para o Instagram e apresentei o projeto em evento universitário.</p></div>
+</div>
 </div></section>
 
 <section class="band rosa" id="sobre"><div class="in dois sobre">
@@ -195,31 +218,45 @@ footer{background:var(--noite);color:#dcc6e2;padding:22px max(5vw,16px);font-siz
 <section class="band" id="habilidades"><div class="in">
 <h2>O que eu uso, e onde usei</h2>
 <ul class="prova">
-<li><b>React e TypeScript</b><span>LUNÉ: telas, rotas, modo offline e testes com Vitest</span></li>
-<li><b>PostgreSQL e Supabase</b><span>LUNÉ: modelagem, migrations, login e regras de acesso por usuário</span></li>
-<li><b>Python e IA</b><span>Agente de Candidatura: interface, prompts e troca de modelo quando um falha</span></li>
-<li><b>HTML, CSS e JavaScript</b><span>Ciclo e Bibliotech, sem framework</span></li>
-<li><b>Git e GitHub Actions</b><span>LUNÉ: lint, formatação, tipos, testes e build a cada pull request</span></li>
-<li><b>SAP e Excel</b><span>Rotina administrativa e de logística</span></li>
+<li><b>Java e Spring Boot</b><span>ProGest: API, regras de negócio e testes</span></li>
+<li><b>Angular, React e TypeScript</b><span>ProGest: site e painel. LUNÉ: telas e modo offline</span></li>
+<li><b>Segurança em aplicações</b><span>ProGest: perfis de acesso, senhas com hash (BCrypt) e link de recuperação de uso único</span></li>
+<li><b>PostgreSQL e modelagem</b><span>LUNÉ e ProGest, com Supabase</span></li>
+<li><b>Python e IA</b><span>Agente de Candidatura e iniciação científica</span></li>
+<li><b>Docker, AWS e GitHub Actions</b><span>ProGest: publicação na EC2 e testes a cada pull request</span></li>
+<li><b>SAP, Excel, SharePoint e Power Platform</b><span>Rotina de logística na Solenis</span></li>
+<li><b>Scrum e Kanban</b><span>Tarefas em issues e quadro, com revisão por pull request</span></li>
 </ul>
-<p class="estuda"><b>Estudando agora:</b> Java, orientação a objetos, Docker, Python avançado e inglês.</p>
+<p class="estuda"><b>Estudando agora:</b> visão computacional, machine learning, Python avançado e inglês (nível básico, com aulas particulares).</p>
 </div></section>
 
 <section class="band noite" id="experiencia"><div class="in">
-<h2>Experiência</h2>
+<h2>Experiência com sistemas, dados e usuários</h2>
 <ul class="exp">
-<li><div><p class="q">Fev 2026 até hoje</p><p class="o">Solenis, jovem aprendiz</p></div><div><h3>Auxiliar de logística</h3><p>Confiro notas fiscais todos os dias, consulto dados no SAP, cuido do arquivo físico e digital e aviso as áreas quando há ocorrência nas entregas.</p></div></li>
-<li><div><p class="q">Set a nov 2025</p><p class="o">Governo do Estado de São Paulo</p></div><div><h3>Aluna monitora de Língua Portuguesa</h3><p>Planejei e dei reforço para turmas do 9º ano e do 3º ano do ensino médio, na preparação para o SAEB e o SARESP.</p></div></li>
-<li><div><p class="q">Mar 2024 a jun 2025</p><p class="o">Consórcio Novo Sorocaba Ambiental, jovem aprendiz</p></div><div><h3>Auxiliar administrativa</h3><p>Atendi público e funcionários, organizei documentos e apoiei o RH com prontuários, holerites e cartões de ponto.</p></div></li>
+<li><div><p class="q">Fev 2026 até hoje</p><p class="o">Solenis</p><p class="o">Jovem aprendiz, auxiliar de logística</p></div><div><h3>Sistemas corporativos e dados</h3><ul class="pts">
+<li>Consulto, cadastro e organizo dados no ERP SAP: requisições de compra, documentos de transporte e transportadoras.</li>
+<li>Faço a triagem de ocorrências e acompanho cada pendência com as áreas até resolver.</li>
+<li>Controlo o estoque de insumos em Excel, com formatação condicional.</li>
+<li>Opero o portal interno, da criação das entregas ao envio para faturamento.</li>
+<li>Já usei SharePoint e Power Platform nas rotinas da área.</li></ul>
+<p class="ti"><b>Em TI, isso vira:</b> triagem de chamados, qualidade de dados e rastreabilidade.</p></div></li>
+<li><div><p class="q">Mar 2024 a jun 2025</p><p class="o">Consórcio Novo Sorocaba Ambiental</p><p class="o">Jovem aprendiz, auxiliar administrativa</p></div><div><h3>Auditoria de registros e atendimento</h3><ul class="pts">
+<li>Auditei registros de ponto por fluxos padronizados, em uma operação com cerca de 500 colaboradores.</li>
+<li>Monitorei todos os dias o indicador de absenteísmo.</li>
+<li>Atendi colaboradores e público externo, entendendo a demanda e direcionando a solução.</li></ul>
+<p class="ti"><b>Em TI, isso vira:</b> análise de dados, cuidado com informação sensível e suporte a usuários.</p></div></li>
+<li><div><p class="q">Set a nov 2025</p><p class="o">Governo do Estado de São Paulo</p><p class="o">Aluna monitora de Língua Portuguesa</p></div><div><h3>Ensino e comunicação</h3><ul class="pts">
+<li>Planejei e dei reforço para o 9º ano e a 3ª série do ensino médio.</li></ul>
+<p class="ti"><b>Em TI, isso vira:</b> documentação clara e explicação para quem não é da área.</p></div></li>
 </ul>
-<p class="dest"><b>Aprendiz Destaque</b>, reconhecimento da Guarda Mirim de Sorocaba na turma ADM 1.</p>
+<p class="dest"><b>Aprendiz Destaque</b>, reconhecimento da Guarda Mirim de Sorocaba em maio de 2025.</p>
 </div></section>
 
 <section class="band" id="formacao"><div class="in">
 <h2 style="margin-bottom:36px">Formação</h2>
 <div class="dois form">
 <div><h3>Estudos</h3>
-<div class="curso"><b>Análise e Desenvolvimento de Sistemas</b><span>SENAI Gaspar Ricardo Junior, 2026, em andamento</span></div>
+<div class="curso"><b>Análise e Desenvolvimento de Sistemas</b><span>SENAI Gaspar Ricardo Junior, 2º semestre, conclusão prevista para dezembro de 2027</span></div>
 <div class="curso"><b>Técnico em Administração integrado ao ensino médio</b><span>E.E. Prof. Júlio Bierrenbach Lima, 2023 a 2025</span></div></div>
 <div><h3>Cursos concluídos</h3><div class="cursos" id="cursos"></div></div>
 </div></div></section>
@@ -227,7 +264,7 @@ footer{background:var(--noite);color:#dcc6e2;padding:22px max(5vw,16px);font-siz
 
 <section class="band fim" id="contato"><div class="in">
 <h2>Vamos conversar?</h2>
-<p>Estou aberta a estágio, vaga júnior e projetos em equipe. Meu e-mail é <b class="mail">contato.liviaghirardi@gmail.com</b>.</p>
+<p>Estou aberta a estágio em TI e a projetos em equipe. Meu e-mail é <b class="mail">contato.liviaghirardi@gmail.com</b>.</p>
 <div class="acts"><a class="btn" href="mailto:contato.liviaghirardi@gmail.com">Mandar e-mail</a><a class="lk" href="https://www.linkedin.com/in/l%C3%ADviaghirardi">LinkedIn</a><a class="lk" href="https://github.com/liviaghirardi">GitHub</a></div>
 </div></section>
 <footer><div class="in">© 2026 Lívia Ghirardi. Feito em Sorocaba, com a supervisão de um gato.</div></footer>
@@ -237,15 +274,16 @@ footer{background:var(--noite);color:#dcc6e2;padding:22px max(5vw,16px);font-siz
 const $=i=>document.getElementById(i);
 // Livros da estante: âncora, título, x, largura, altura, cor, cor da faixa, cor do texto
 $('livros').innerHTML=[
- ['lune','LUNÉ',22,78,318,'#c9a0de','#8a4fa3','#2c1633'],
- ['agente','Agente IA',102,66,276,'#ffa9c6','#d9698f','#2c1633'],
- ['ciclo','Ciclo',170,62,300,'#7b3b43','#f3c9ae','#ffffff'],
- ['bibliotech','Bibliotech',234,74,258,'#e98a3c','#fff0c9','#2c1633']
+ ['progest','ProGest',12,76,338,'#23232e','#f4a732','#ffffff'],
+ ['lune','LUNÉ',90,62,300,'#c9a0de','#8a4fa3','#2c1633'],
+ ['agente','Agente IA',154,60,268,'#ffa9c6','#d9698f','#2c1633'],
+ ['ciclo','Ciclo',216,54,290,'#7b3b43','#f3c9ae','#ffffff'],
+ ['bibliotech','Bibliotech',272,66,252,'#e98a3c','#fff0c9','#2c1633']
 ].map(([id,t,x,w,h,c,f,k])=>`<a class="livro" href="#${id}" aria-label="Ir para o projeto ${t}"><rect x="${x}" y="${600-h}" width="${w}" height="${h}" rx="5" fill="${c}"/><path d="M${x+w-9} ${601-h}h5a4 4 0 0 1 4 4v${h-5}h-9z" fill="#2c1633" opacity=".18"/><path d="M${x} ${622-h}h${w}v7h-${w}zM${x} ${634-h}h${w}v3h-${w}zM${x} 566h${w}v7h-${w}z" fill="${f}"/><text transform="translate(${x+w/2+8} 548) rotate(-90)" fill="${k}">${t}</text></a>`).join('');
 
 $('cursos').innerHTML=[
- ['Microsoft Azure Fundamentals (AZ‑900)','SENAI'],['Java Fundamentals (Oracle)','SENAI'],['Fundamentos do Python','SENAI'],
- ['Suporte técnico e redes','Google, no Coursera'],['Power BI','SENAI'],['Excel','SENAI'],['Informática básica','SENAI'],['Arco Ocupacional Administrativo','Guarda Mirim de Sorocaba']
+ ['Implantação de serviços em nuvem (AZ‑900)','SENAI, 40h'],['Java Fundamentals (Oracle)','SENAI, 80h'],['Fundamentos do Python 1','SENAI, 30h'],
+ ['Redes de computadores','Google, no Coursera, 21h'],['Suporte técnico','Google, no Coursera, 19h'],['Power BI','SENAI, 32h'],['Excel básico','SENAI, 20h'],['Arco Ocupacional Administrativo','Guarda Mirim de Sorocaba, 552h']
 ].map(([n,o])=>`<div class="curso"><b>${n}</b><span>${o}</span></div>`).join('');
 
 // Gatinho: o brilho dos olhos segue o cursor e ele ronrona com carinho
