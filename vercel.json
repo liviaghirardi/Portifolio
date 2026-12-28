@@ -1,0 +1,8 @@
+{
+  "redirects": [
+    { "source": "/projetos.html", "destination": "/#projetos", "permanent": false },
+    { "source": "/habilidades.html", "destination": "/#habilidades", "permanent": false },
+    { "source": "/formacao.html", "destination": "/#formacao", "permanent": false },
+    { "source": "/experiencias.html", "destination": "/#experiencia", "permanent": false }
+  ]
+}

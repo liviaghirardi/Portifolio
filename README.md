@@ -14,28 +14,27 @@
 
 ## ✨ O que você vai encontrar aqui
 
-- **Sobre Mim:** Um resumo sobre minha trajetória, o que estou estudando e meus objetivos profissionais.
-- **Projetos:** Uma vitrine com meus principais trabalhos (incluindo links para os repositórios e deploys).
-- **Habilidades:** As principais linguagens, ferramentas e tecnologias que utilizo no dia a dia.
-- **Contato:** Links para me encontrar no LinkedIn, GitHub e e-mail.
+- **Projetos:** ProGest, LUNÉ, Agente de Candidatura IA, Ciclo e Bibliotech, com telas, decisões, links e código.
+- **Sobre:** quem eu sou e como gosto de aprender.
+- **Habilidades:** o que eu uso e em qual projeto usei.
+- **Experiência e formação:** trajetória profissional, estudos e cursos.
+- **Contato:** e-mail, LinkedIn e GitHub.
 
----
+## 🛠️ Tecnologias
 
-## 🛠️ Tecnologias Utilizadas
+HTML, CSS e JavaScript, sem framework e sem etapa de build. Hospedagem na Vercel, com deploy automático a cada push na `main`.
 
-Este projeto foi construído utilizando as seguintes tecnologias:
-
-* **HTML5 & CSS3:** Estruturação e estilização do layout.
-* **JavaScript (ES6+):** Para interatividade e animações da página.
-* **Vercel:** Hospedagem e CI/CD.
-
----
-
-## 📂 Estrutura do Projeto
+## 📂 Estrutura
 
 ```text
 📦 Portifolio
- ┣ 📂 assets       # Imagens, ícones e fotos
- ┣ 📜 index.css    # Estilos da página
- ┣ 📜 index.html   # Estrutura principal
- ┗ 📜 README.md    # Documentação
+ ┣ 📂 img           # Telas dos projetos
+ ┣ 📜 index.html    # Página, estilos e script
+ ┣ 📜 favicon.svg   # Ícone do site
+ ┣ 📜 vercel.json   # Redireciona os endereços antigos
+ ┗ 📜 README.md
+```
+
+## ▶️ Como rodar
+
+Abra o `index.html` no navegador.
